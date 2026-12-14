@@ -18,7 +18,8 @@ Data Aggregation
 
 CSV Export
 
-Technologies Used
+
+Technologies Used:
 
 Python
 
